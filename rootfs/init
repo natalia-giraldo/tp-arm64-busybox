@@ -1,0 +1,12 @@
+#!/bin/sh
+
+mount -t proc none /proc
+mount -t sysfs none /sys
+mount -t devtmpfs none /dev
+
+clear
+echo "====================================================================="
+echo "    ARM64 Minimal Linux (Kernel + BusyBox) Ready!"
+echo "====================================================================="
+
+exec setsid cttyhack /bin/sh

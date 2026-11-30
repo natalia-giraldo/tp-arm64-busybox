@@ -1,0 +1,8 @@
+# Ignore downloaded sources, build artifacts and compiled outputs
+src/
+build/
+output/
+
+# Ignore everything inside rootfs except the /init script (and future configs/web files)
+rootfs/*
+!rootfs/init
